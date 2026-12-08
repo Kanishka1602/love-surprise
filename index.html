@@ -1,1 +1,124 @@
-Hello Aduu
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Little World ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="music-player">
+    <button onclick="toggleMusic()" id="musicBtn">
+        🎵 Play Our Song
+    </button>
+
+    <audio id="mySong" loop>
+        <source src="Into You.mp3.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<section id="screen1">
+    <h1>Someone has a surprise for you 💗</h1>
+    <p>Someone has something special to tell you!</p>
+    <button onclick="nextScreen(2)">Open Your Surprise 💌</button>
+</section>
+
+<section id="screen2" style="display:none">
+    <h1>How Special You Are ❤️</h1>
+    <p>You're my favourite person!</p>
+    <p>My biggest happiness 🥹</p>
+    <p>My favourite notification 💗</p>
+    <button onclick="nextScreen(3)">Next ➜</button>
+</section>
+
+<section id="screen3" style="display:none">
+
+
+    <h1>Our Beautiful Memories ❤️</h1>
+
+<p>Aduu, these moments are so special! 🥹</p>
+
+<div class="photos">
+
+    <div>
+        <img src="photo1.jpeg.jpeg" alt="Memory 1">
+        <p>Favourite photo of us ❤️</p>
+    </div>
+
+    <div>
+        <img src="photo2.jpeg.jpeg" alt="Memory 2">
+        <p>My favourite selfie 🥹</p>
+    </div>
+
+    <div>
+        <img src="photo3.jpeg.jpeg" alt="Memory 3">
+        <p>Our little memories 💗</p>
+    </div>
+
+    <div>
+        <img src="photo4.jpeg.jpeg" alt="Memory 4">
+        <p>Forever special ✨</p>
+    </div>
+
+</div>
+
+<button onclick="nextScreen(4)">
+    Next ➜ 💗
+</button>
+
+
+
+</section>
+
+<section id="screen4" style="display:none">
+
+    <h1>A Little Surprise 💗</h1>
+
+    <p>Aduu, someone has a letter for you!</p>
+
+    <div class="envelope" onclick="openLetter()">
+        💌
+        <p>Click to open</p>
+    </div>
+
+    <div id="letter" style="display:none">
+
+        <h2>Dear Aduu ❤️</h2>
+
+        <p>
+            I'm sorry for whatever hurt you.
+            You mean a lot to me.
+            Can you please talk to me? 🥺❤️
+        </p>
+
+        <p>With love,<br>Your favourite idiot 💗</p>
+
+        <button onclick="nextScreen(5)">Next ➜</button>
+
+    </div>
+
+</section>
+    
+
+<section id="screen5" style="display:none">
+
+    <h1 class="final-title">Aduu, One Last Question! 🥺❤️</h1>
+
+    <p class="final-message">
+        Will you forgive your favourite idiot?
+    </p>
+
+    <div class="big-heart">💗</div>
+
+    <button onclick="forgive()">YESSS ❤️</button>
+
+    <button onclick="alert('Take your time, Aduu 🥺❤️')">
+        Let Me Think 😤
+    </button>
+
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
